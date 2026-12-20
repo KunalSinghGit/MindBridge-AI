@@ -60,7 +60,7 @@ function Tutor({ onBack }) {
       setPracticeFeedback("");
 
       const response = await axios.post(
-        "https://mind-bridge-ai-68gi.vercel.app/api/tutor/submit"
+        "https://mind-bridge-ai-68gi.vercel.app/api/tutor/submit",
         {
           userId: "student_001",
           question: currentQuestion.question,

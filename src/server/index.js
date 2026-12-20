@@ -1,5 +1,5 @@
 require("express");
 
-const app = require("./src/server/server");
+const app = require("./server");
 
 module.exports = app;
